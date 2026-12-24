@@ -1,2 +1,0 @@
-# veritabani
-Veritabanı final ödevi
